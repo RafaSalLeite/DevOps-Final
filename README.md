@@ -7,7 +7,8 @@ Projeto final da disciplina de DevOps, desenvolvido por **Rafaela, Jade e Breno*
 Site estático de uma organização social fictícia:
 
 - `index.html`: página inicial
-- `projeto.html`: segunda página acessível pela navegação
+- `projeto.html`: página sobre o projeto
+- `participar.html`: página com formas de participação
 - `css/style.css`: estilos
 
 ## Como executar localmente
@@ -49,4 +50,3 @@ Preencha `wrangler.toml` com o nome real do projeto Cloudflare Pages e atualize 
 - [ ] Registrar `terraform plan`
 - [ ] Publicar e testar as duas páginas
 - [ ] Executar uma falha real de validação, registrar evidências e corrigir
-
