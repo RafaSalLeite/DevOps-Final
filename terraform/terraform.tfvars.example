@@ -1,4 +1,8 @@
-cloudflare_api_token = "PREENCHER_NO_JENKINS"
-account_id           = "PREENCHER_ACCOUNT_ID"
-project_name         = "PREENCHER_NOME_DO_PROJETO"
+# Não crie um terraform.tfvars com segredos. O Jenkins injeta os dois valores abaixo.
+# cloudflare_api_token = "CLOUDFLARE_API_TOKEN"
+# account_id           = "CLOUDFLARE_ACCOUNT_ID"
+
+project_name         = "aurora-social-site"
+production_branch    = "main"
+compatibility_date   = "2026-01-01"
 
