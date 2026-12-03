@@ -1,0 +1,4 @@
+cloudflare_api_token = "PREENCHER_NO_JENKINS"
+account_id           = "PREENCHER_ACCOUNT_ID"
+project_name         = "PREENCHER_NOME_DO_PROJETO"
+
