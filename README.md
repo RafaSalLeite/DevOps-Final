@@ -34,9 +34,11 @@ Não coloque tokens, senhas, `terraform.tfstate` ou planos no repositório. Conf
 
 - `CLOUDFLARE_API_TOKEN`
 - `CLOUDFLARE_ACCOUNT_ID`
+- `R2_ACCESS_KEY_ID`
+- `R2_SECRET_ACCESS_KEY`
 - `SONAR_TOKEN`
 
-Preencha `wrangler.toml` com o nome real do projeto Cloudflare Pages e atualize `terraform/variables.tf`.
+O projeto Cloudflare Pages é criado pelo Terraform. Antes da primeira pipeline, crie somente o bucket privado R2 para o state e informe seu nome em `TF_STATE_BUCKET` no `Jenkinsfile`. Preencha `wrangler.toml` com o mesmo nome definido em `CF_PAGES_PROJECT`.
 
 ## Checklist da entrega
 
