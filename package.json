@@ -1,0 +1,7 @@
+{
+  "name": "aurora-social-p4",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {"test": "htmlhint --config .htmlhintrc site/*.html"},
+  "devDependencies": {"htmlhint": "^1.1.4", "wrangler": "^4.0.0"}
+}
