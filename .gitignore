@@ -1,8 +1,10 @@
+node_modules/
 .terraform/
 *.tfstate
 *.tfstate.*
 *.tfplan
+*.tfvars
+*.tfvars.json
 .env
-node_modules/
-dist/
-
+.env.*
+.scannerwork/
